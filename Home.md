@@ -1,4 +1,5 @@
 # 📚 Documentación del Motor de Física MFAU
+https://doi.org/10.5281/zenodo.19672659
 
 Este simulador no utiliza las ecuaciones de fuerza de Newton $F = G \frac{m_1 m_2}{r^2}$, sino que implementa una **cinemática de fluidos** basada en el **Modelo de Flujo Atómico Unificado**.
 
